@@ -1,4 +1,3 @@
-// Componente que renderiza a lista de livros
 import { BookItem } from './BookItem';
 import { BookListProps } from '../types/Book';
 import '../styles/BookList.css';

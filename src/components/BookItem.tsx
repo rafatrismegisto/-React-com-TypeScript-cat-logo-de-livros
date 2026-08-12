@@ -1,4 +1,3 @@
-// Componente que representa um único livro na lista
 import { BookItemProps } from '../types/Book';
 import '../styles/BookItem.css';
 

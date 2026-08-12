@@ -1,4 +1,3 @@
-// Componente principal da aplicação
 import { useEffect, useState } from 'react';
 import { Book, BookFormData, AppState } from './types/Book';
 import { BookList } from './components/BookList';
@@ -18,7 +17,6 @@ function App() {
     error: null,
   });
 
-  // Carregar livros ao iniciar a aplicação
   useEffect(() => {
     loadBooks();
   }, []);

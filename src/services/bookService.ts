@@ -1,5 +1,3 @@
-// Serviço de API para operações CRUD com a API crudcrud.com
-// Com fallback para dados mockados quando a API não está disponível
 import axios from 'axios';
 import { Book, BookFormData } from '../types/Book';
 import { API_BASE_URL } from '../config/api';
@@ -11,7 +9,6 @@ const api = axios.create({
   },
 });
 
-// Dados mockados para quando a API não está disponível
 let mockBooks: Book[] = [
   {
     _id: '1',
@@ -33,9 +30,6 @@ let mockBooks: Book[] = [
   },
 ];
 
-/**
- * Obtém todos os livros (tenta API real, fallback para mock)
- */
 export const fetchBooks = async (): Promise<Book[]> => {
   try {
     const response = await api.get<Book[]>('/');
@@ -47,9 +41,6 @@ export const fetchBooks = async (): Promise<Book[]> => {
   }
 };
 
-/**
- * Adiciona um novo livro (tenta API real, fallback para mock)
- */
 export const addBook = async (bookData: BookFormData): Promise<Book> => {
   try {
     const response = await api.post<Book>('/', bookData);
@@ -65,9 +56,6 @@ export const addBook = async (bookData: BookFormData): Promise<Book> => {
   }
 };
 
-/**
- * Remove um livro (tenta API real, fallback para mock)
- */
 export const deleteBook = async (id: string): Promise<void> => {
   try {
     await api.delete(`/${id}`);
@@ -77,9 +65,6 @@ export const deleteBook = async (id: string): Promise<void> => {
   }
 };
 
-/**
- * Atualiza o status de um livro (tenta API real, fallback para mock)
- */
 export const updateBook = async (
   id: string,
   bookData: Partial<Book>

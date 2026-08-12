@@ -128,47 +128,6 @@ DELETE /livros/{id}
 ```json
 {}
 ```
-
-## Exemplo Completo de Fluxo
-
-### 1. Iniciar aplicação
-```bash
-npm install
-npm run dev
-```
-
-### 2. Verificar API manualmente (opcional)
-```bash
-curl https://crudcrud.com/api/seu_endpoint/livros
-```
-
-### 3. Usar a aplicação
-- Abrir http://localhost:3000
-- Preencher formulário e clicar "Adicionar Livro"
-- Ver livro aparecer na lista
-- Clicar em "Remover" para deletar
-- Clicar em "Marcar como lido" para atualizar status
-
-## ⚠️ Importante
-
-- **A URL é única**: Cada visita ao crudcrud.com gera uma URL diferente
-- **Dados persistem**: Os dados adicionados ficam armazenados no crudcrud.com
-- **Sem autenticação**: Qualquer pessoa com a URL pode acessar seus dados
-- **Limite de requisições**: crudcrud.com pode ter limite de requisições para fins de demonstração
-
-## Dicas de Desenvolvimento
-
-### Debugar Requisições
-Abra o DevTools do navegador (F12) → Aba "Network" para ver todas as requisições HTTP
-
-### Verificar Erros
-Abra o DevTools (F12) → Aba "Console" para ver mensagens de erro
-
-### Limpar Dados
-Se quiser começar do zero, gere um novo endpoint no crudcrud.com
-
-## Exemplo de Uso na Aplicação
-
 ```typescript
 // src/services/bookService.ts usa axios internamente
 
@@ -189,4 +148,3 @@ console.log(newBook._id); // ID gerado pela API
 
 ---
 
-**Dúvidas? Verifique o README.md ou consulte a documentação do crudcrud.com**

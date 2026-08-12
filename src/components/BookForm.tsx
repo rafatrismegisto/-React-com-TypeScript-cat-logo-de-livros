@@ -1,4 +1,3 @@
-// Componente formulário para adicionar um novo livro
 import { useState, FormEvent, ChangeEvent } from 'react';
 import { BookFormData, BookFormProps } from '../types/Book';
 import '../styles/BookForm.css';
@@ -26,7 +25,6 @@ export const BookForm = ({ onAddBook, isLoading }: BookFormProps) => {
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    // Validação básica
     if (!formData.title.trim() || !formData.author.trim()) {
       setError('Por favor, preencha todos os campos!');
       return;
@@ -34,7 +32,6 @@ export const BookForm = ({ onAddBook, isLoading }: BookFormProps) => {
 
     try {
       onAddBook(formData);
-      // Limpar formulário após sucesso
       setFormData({
         title: '',
         author: '',
