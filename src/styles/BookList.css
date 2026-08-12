@@ -1,0 +1,43 @@
+/* Estilos da lista de livros */
+
+.book-list {
+  background-color: white;
+  border-radius: var(--border-radius);
+  padding: 25px;
+  box-shadow: var(--box-shadow-lg);
+}
+
+.book-list h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.books-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.book-list.empty,
+.book-list.loading {
+  text-align: center;
+  padding: 50px 25px;
+  color: var(--text-secondary);
+}
+
+.book-list.empty p,
+.book-list.loading p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .book-list {
+    padding: 20px;
+  }
+
+  .book-list h2 {
+    font-size: 1.3rem;
+  }
+}

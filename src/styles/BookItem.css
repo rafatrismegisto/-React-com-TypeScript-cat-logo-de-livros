@@ -1,0 +1,144 @@
+/* Estilos do item de livro */
+
+.book-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px;
+  background-color: #f9fafb;
+  border: 1px solid var(--gray-medium);
+  border-radius: var(--border-radius);
+  transition: all 0.3s ease;
+}
+
+.book-item:hover {
+  box-shadow: var(--box-shadow-lg);
+  border-color: var(--primary-color);
+  background-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.book-content {
+  flex: 1;
+}
+
+.book-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 5px;
+}
+
+.book-author {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.book-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.book-status.read {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.book-status.unread {
+  background-color: #fef2f2;
+  color: #7f1d1d;
+}
+
+.book-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-toggle,
+.btn-delete {
+  padding: 8px 14px;
+  border-radius: var(--border-radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btn-toggle {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-toggle:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--box-shadow);
+}
+
+.btn-delete {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #dc2626;
+  transform: translateY(-2px);
+  box-shadow: var(--box-shadow);
+}
+
+.btn-toggle:active,
+.btn-delete:active {
+  transform: translateY(0);
+}
+
+.btn-toggle:disabled,
+.btn-delete:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .book-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .book-actions {
+    width: 100%;
+  }
+
+  .btn-toggle,
+  .btn-delete {
+    flex: 1;
+    min-width: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .book-item {
+    padding: 12px;
+  }
+
+  .book-title {
+    font-size: 1.1rem;
+  }
+
+  .book-actions {
+    flex-direction: column;
+  }
+
+  .btn-toggle,
+  .btn-delete {
+    width: 100%;
+  }
+}

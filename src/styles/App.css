@@ -1,0 +1,91 @@
+/* Estilos do componente principal App */
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.app-header {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.95) 0%, rgba(118, 75, 162, 0.95) 100%);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: var(--box-shadow-lg);
+}
+
+.app-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.app-header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.app-main {
+  flex: 1;
+  padding: 30px 20px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.error-banner {
+  background-color: #fecaca;
+  border: 2px solid var(--danger-color);
+  border-radius: var(--border-radius);
+  padding: 15px;
+  margin-bottom: 20px;
+  color: #7f1d1d;
+  font-weight: 600;
+  box-shadow: var(--box-shadow);
+}
+
+.error-banner code {
+  background-color: rgba(255, 255, 255, 0.5);
+  color: #7f1d1d;
+  padding: 2px 6px;
+}
+
+.error-banner small {
+  display: block;
+  margin-top: 8px;
+  font-weight: normal;
+  opacity: 0.9;
+}
+
+.app-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .app-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+.app-footer {
+  background-color: rgba(0, 0, 0, 0.1);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto;
+}
+
+.app-footer code {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  padding: 2px 6px;
+}
