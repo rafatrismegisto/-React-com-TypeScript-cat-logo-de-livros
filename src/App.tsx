@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Book, BookFormData, AppState } from './types/Book';
+import { BookFormData, AppState } from './types/Book';
 import { BookList } from './components/BookList';
 import { BookForm } from './components/BookForm';
 import {
@@ -89,7 +89,7 @@ function App() {
       if (!book) return;
 
       const newStatus = book.status === 'Lido' ? 'Não lido' : 'Lido';
-      const updatedBook = await updateBook(id, { status: newStatus });
+      await updateBook(id, { status: newStatus });
 
       setState((prev) => ({
         ...prev,
